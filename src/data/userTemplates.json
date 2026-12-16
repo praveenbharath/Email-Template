@@ -1,0 +1,288 @@
+[
+  {
+    "_id": "tpl_34481a4468f74f8f823b97ab09c1f445",
+    "orgId": "org_123456",
+    "name": "Monthly Newsletter",
+    "description": "A responsive advanced marketing email with header, image, button, and footer.",
+    "status": "DRAFT",
+    "version": { "$numberLong": "1" },
+    "folderId": "folder_001",
+    "blocks": [
+      { "text": "Your Monthly Updates", "type": "header" },
+      { "text": "Check out our latest news and products this month.", "type": "paragraph" },
+      { "text": "Article 1: Learn more about our features.", "type": "column" },
+      { "text": "Article 2: Discover new products this month.", "type": "column" },
+      { "text": "Read More|https://www.example.com/newsletter", "type": "button" },
+      { "text": "", "type": "divider" },
+      { "text": "<div class='footer'>Follow us on social media | © 2025 Example Company</div>", "type": "rawHtml" }
+    ],
+    "styles": "body { font-family:'Arial', sans-serif; margin:0; padding:0; background:#f9f9f9; } h1 { color:#2a2a2a; text-align:center; } p { font-size:16px; line-height:1.5; color:#555; } a.button { display:inline-block; padding:12px 25px; border-radius:5px; background:#ff6f61; color:#fff; font-weight:bold; text-decoration:none; margin:10px 0; } img { max-width:100%; display:block; margin:auto; border-radius:8px; } .columns { width:100%; table-layout:fixed; } .column { width:50%; padding:10px; vertical-align:top; } .divider { border-top:1px solid #ccc; margin:20px 0; } .footer { font-size:12px; color:#888; text-align:center; margin-top:20px; }",
+    "metadata": {
+      "category": "Marketing",
+      "tags": ["newsletter", "promo", "advanced-email"],
+      "ownership": { "type": "org", "orgId": "org_123456", "userId": "user_789" },
+      "createdBy": "user_789",
+      "createdAt": { "$date": "2025-12-04T08:00:00.000Z" },
+      "updatedAt": { "$date": "2025-12-04T08:00:00.000Z" }
+    },
+    "createdBy": "user_789",
+    "createdAt": { "$date": "2025-12-04T09:36:05.286Z" },
+    "updatedAt": { "$date": "2025-12-04T09:36:05.286Z" },
+    "_class": "com.triaxa.templateService.model.template.Template",
+    "assetId": "asset_5518bface38c43abb7db4acc2cd5c019"
+  },
+  {
+    "_id": "tpl_0aeae4b1f7e345909dcde3b6f39c3d65",
+    "orgId": "org_123456",
+    "name": "Limited Time Offer",
+    "description": "A responsive advanced marketing email with header, image, button, and footer.",
+    "status": "DRAFT",
+    "version": { "$numberLong": "1" },
+    "folderId": "folder_001",
+    "blocks": [
+      { "text": "Flash Sale: 50% Off!", "type": "header" },
+      { "text": "http://localhost:8089/api/internal/content/templates/assets/a7403da8-bac6-4943-9dda-5014c12f6d79_pre7.png", "type": "image" },
+      { "text": "Hurry! Offer valid until 10th Dec 2025.", "type": "paragraph" },
+      { "text": "Shop Now|https://www.example.com/sale", "type": "button" },
+      { "text": "", "type": "divider" },
+      { "text": "Check out our new arrivals while you’re here.", "type": "paragraph" },
+      { "text": "<div class='footer'>© 2025 Example Company</div>", "type": "rawHtml" }
+    ],
+    "styles": "body{font-family:Arial,sans-serif;margin:0;padding:0;background:#fff8e1;} h1{color:#ff9800;text-align:center;} p{font-size:16px;line-height:1.5;color:#333;text-align:center;} a.button{display:inline-block;padding:12px 25px;border-radius:5px;background:#ff9800;color:#fff;font-weight:bold;text-decoration:none;margin:10px 0;} img{display:block;margin:20px auto;max-width:100%;border-radius:8px;} .divider{border-top:1px solid #ddd;margin:20px 0;} .footer{font-size:12px;color:#999;text-align:center;margin-top:20px;}",
+    "metadata": {
+      "category": "Marketing",
+      "tags": ["newsletter", "promo", "advanced-email"],
+      "ownership": { "type": "org", "orgId": "org_123456", "userId": "user_789" },
+      "createdBy": "user_789",
+      "createdAt": { "$date": "2025-12-04T08:00:00.000Z" },
+      "updatedAt": { "$date": "2025-12-04T08:00:00.000Z" }
+    },
+    "createdBy": "user_789",
+    "createdAt": { "$date": "2025-12-04T09:38:32.151Z" },
+    "updatedAt": { "$date": "2025-12-04T09:38:32.151Z" },
+    "_class": "com.triaxa.templateService.model.template.Template",
+    "assetId": "asset_5518bface38c43abb7db4acc2cd5c019"
+  },
+  {
+    "_id": "tpl_1487ccfb8a3d499c91d0134b82c402e0",
+    "orgId": "org_123456",
+    "name": "Advanced Marketing Email",
+    "description": "A responsive advanced marketing email with header, image, button, and footer.",
+    "status": "DRAFT",
+    "version": { "$numberLong": "1" },
+    "folderId": "folder_001",
+    "blocks": [
+      { "text": "Welcome, {{firstName}}!", "type": "header" },
+      { "text": "We’re thrilled to have you onboard. Let’s get started!", "type": "paragraph" },
+      { "text": "http://localhost:8089/api/internal/content/templates/assets/a7403da8-bac6-4943-9dda-5014c12f6d79_pre7.png", "type": "image" },
+      { "text": "Get Started|https://www.example.com/start", "type": "button" },
+      { "text": "", "type": "divider" },
+      { "text": "<div class='footer'>© 2025 Example Company. All rights reserved.</div>", "type": "rawHtml" }
+    ],
+    "styles": "body { font-family: 'Arial', sans-serif; margin:0; padding:0; background:#f4f4f4; } h1 { color:#1a73e8; text-align:center; } p { font-size:16px; line-height:1.5; color:#333; text-align:center; } a.button { display:inline-block; padding:12px 25px; border-radius:5px; background:#1a73e8; color:#fff; font-weight:bold; text-decoration:none; margin:10px 0; } img { display:block; margin:20px auto; max-width:100%; border-radius:8px; } .divider { border-top:1px solid #ddd; margin:20px 0; } .footer { font-size:12px; color:#999; text-align:center; margin-top:20px; }",
+    "metadata": {
+      "category": "Marketing",
+      "tags": ["newsletter", "promo", "advanced-email"],
+      "ownership": { "type": "org", "orgId": "org_123456", "userId": "user_789" },
+      "createdBy": "user_789",
+      "createdAt": { "$date": "2025-12-04T08:00:00.000Z" },
+      "updatedAt": { "$date": "2025-12-04T08:00:00.000Z" }
+    },
+    "createdBy": "user_789",
+    "createdAt": { "$date": "2025-12-04T09:33:49.553Z" },
+    "updatedAt": { "$date": "2025-12-04T09:33:49.553Z" },
+    "_class": "com.triaxa.templateService.model.template.Template",
+    "assetId": "asset_5518bface38c43abb7db4acc2cd5c019"
+  },
+  {
+    "_id": "tpl_7237fc1fc09141aa8f4dce3fbc334583",
+    "orgId": "org_123456",
+    "name": "Holiday Greetings",
+    "description": "A responsive advanced marketing email with header, image, button, and footer.",
+    "status": "DRAFT",
+    "version": { "$numberLong": "1" },
+    "folderId": "folder_001",
+    "assetId": "asset_5518bface38c43abb7db4acc2cd5c019",
+    "blocks": [
+      { "text": "Happy Holidays, {{firstName}}!", "type": "header" },
+      { "text": "Wishing you a joyful holiday season and a prosperous new year.", "type": "paragraph" },
+      { "text": "Learn More|https://www.example.com/holidays", "type": "button" },
+      { "text": "", "type": "divider" },
+      { "text": "<div class='footer'>© 2025 Example Company</div>", "type": "rawHtml" },
+      { "text": "http://localhost:8089/api/internal/content/templates/assets/asset_08218199d69b494086821965bf4876cc", "type": "image" }
+    ],
+    "styles": "body{font-family:Arial,sans-serif;margin:0;padding:0;background:#e3f2fd;} h1{color:#1976d2;text-align:center;} p{font-size:16px;line-height:1.5;color:#333;text-align:center;} a.button{display:inline-block;padding:12px 25px;border-radius:5px;background:#1976d2;color:#fff;font-weight:bold;text-decoration:none;margin:10px 0;} img{display:block;margin:20px auto;max-width:100%;border-radius:8px;} .divider{border-top:1px solid #ccc;margin:20px 0;} .footer{font-size:12px;color:#666;text-align:center;margin-top:20px;}",
+    "metadata": {
+      "category": "Marketing",
+      "tags": ["newsletter", "promo", "advanced-email"],
+      "ownership": { "type": "org", "orgId": "org_123456", "userId": "user_789" },
+      "createdBy": "user_789",
+      "createdAt": { "$date": "2025-12-04T08:00:00.000Z" },
+      "updatedAt": { "$date": "2025-12-04T08:00:00.000Z" }
+    },
+    "createdBy": "user_789",
+    "createdAt": { "$date": "2025-12-05T06:04:25.830Z" },
+    "updatedAt": { "$date": "2025-12-05T06:04:25.830Z" },
+    "_class": "com.triaxa.templateService.model.template.Template"
+  },
+  {
+    "_id": "tpl_0974d4c0ea97497fbcdd45ecaef27182",
+    "orgId": "org_123456",
+    "name": "Event Invitation",
+    "description": "A responsive advanced marketing email with header, image, button, and footer.",
+    "status": "DRAFT",
+    "version": { "$numberLong": "1" },
+    "folderId": "folder_001",
+    "blocks": [
+      { "text": "You’re Invited to Our Annual Event!", "type": "header" },
+      { "text": "Join us on 25th Dec 2025 for an exciting evening of networking.", "type": "paragraph" },
+      { "text": "http://localhost:8089/api/internal/content/templates/assets/a7403da8-bac6-4943-9dda-5014c12f6d79_pre7.png", "type": "image" },
+      { "text": "RSVP Now|https://www.example.com/rsvp", "type": "button" },
+      { "text": "", "type": "divider" },
+      { "text": "Location: Grand Hall, City Center", "type": "paragraph" },
+      { "text": "<div class='footer'>© 2025 Example Company</div>", "type": "rawHtml" }
+    ],
+    "styles": "body{font-family:Arial,sans-serif;margin:0;padding:0;background:#f0f8ff;} h1{color:#00796b;text-align:center;} p{font-size:16px;line-height:1.5;color:#333;text-align:center;} a.button{display:inline-block;padding:12px 25px;border-radius:5px;background:#00796b;color:#fff;font-weight:bold;text-decoration:none;margin:10px 0;} img{display:block;margin:20px auto;max-width:100%;border-radius:8px;} .divider{border-top:1px solid #ccc;margin:20px 0;} .footer{font-size:12px;color:#666;text-align:center;margin-top:20px;}",
+    "metadata": {
+      "category": "Marketing",
+      "tags": ["newsletter", "promo", "advanced-email"],
+      "ownership": { "type": "org", "orgId": "org_123456", "userId": "user_789" },
+      "createdBy": "user_789",
+      "createdAt": { "$date": "2025-12-04T08:00:00.000Z" },
+      "updatedAt": { "$date": "2025-12-04T08:00:00.000Z" }
+    },
+    "createdBy": "user_789",
+    "createdAt": { "$date": "2025-12-04T09:37:42.693Z" },
+    "updatedAt": { "$date": "2025-12-04T09:37:42.693Z" },
+    "_class": "com.triaxa.templateService.model.template.Template",
+    "assetId": "asset_5518bface38c43abb7db4acc2cd5c019"
+  },
+  {
+    "_id": "tpl_65bcdfad4bdb4897b4e59dd7ffe911af",
+    "orgId": "org_123456",
+    "name": "Advanced Marketing Email",
+    "description": "A responsive advanced marketing email with header, image, button, and footer.",
+    "status": "DRAFT",
+    "version": { "$numberLong": "5" },
+    "folderId": "folder_001",
+    "blocks": [
+      { "text": "Hello {{firstName}}, Welcome to Our Newsletter!", "type": "header" },
+      { "text": "We are excited to share our latest updates and products with you. Check out our new collection now!", "type": "paragraph" },
+      { "text": "http://localhost:8089/api/internal/content/templates/assets/asset_4ffae4ee2b274de6bbe069311e984bd6", "type": "image" },
+      { "text": "Shop Now|https://www.example.com/shop", "type": "button" },
+      { "text": "", "type": "divider" },
+      { "text": "Stay connected:\nFollow us on social media for latest updates.", "type": "paragraph" },
+      { "text": "<div class='footer'><p>Stay connected:<br />Follow us on social media for latest updates.</p><p style='text-align:center'>© 2025 Example Company. All rights reserved.</p></div>", "type": "rawHtml" }
+    ],
+    "styles": "body { font-family: Arial, sans-serif; } h1 { color: #007bff; } p { font-size: 16px; line-height: 1.5; } a {    margin: 20px; color: #ffffff; text-decoration: none; } a:hover { opacity: 0.8; } img { border-radius: 8px; } .footer { font-size: 12px; color: #999999; text-align: center; margin-top: 20px; }",
+    "metadata": {
+      "category": "Marketing",
+      "tags": ["newsletter", "promo", "advanced-email"],
+      "ownership": { "type": "org", "orgId": "org_123456", "userId": "user_789" },
+      "createdBy": "user_789",
+      "createdAt": { "$date": "2025-12-04T08:00:00.000Z" },
+      "updatedAt": { "$date": "2025-12-04T08:00:00.000Z" }
+    },
+    "createdBy": "user_789",
+    "createdAt": { "$date": "2025-12-04T08:43:34.193Z" },
+    "updatedAt": { "$date": "2025-12-04T09:10:30.474Z" },
+    "_class": "com.triaxa.templateService.model.template.Template",
+    "assetId": "asset_5518bface38c43abb7db4acc2cd5c019"
+  },
+  {
+    "_id": "tpl_7a40b9b16e3d486a83f843bfffe551e9",
+    "orgId": "org_123456",
+    "name": "Customer Feedback Request",
+    "description": "A responsive advanced marketing email with header, image, button, and footer.",
+    "status": "ARCHIVED",
+    "version": { "$numberLong": "1" },
+    "folderId": "folder_001",
+    "assetId": "asset_5518bface38c43abb7db4acc2cd5c019",
+    "blocks": [
+      { "text": "We Value Your Feedback!", "type": "header" },
+      { "text": "Please take a minute to let us know about your experience.", "type": "paragraph" },
+      { "text": "Take Survey|https://www.example.com/survey", "type": "button" },
+      { "text": "", "type": "divider" },
+      { "text": "Your opinion helps us improve our services.", "type": "paragraph" },
+      { "text": "<div class='footer'>© 2025 Example Company</div>", "type": "rawHtml" }
+    ],
+    "styles": "body{font-family:Arial,sans-serif;margin:0;padding:0;background:#f1f8e9;} h1{color:#558b2f;text-align:center;} p{font-size:16px;line-height:1.5;color:#333;text-align:center;} a.button{display:inline-block;padding:12px 25px;border-radius:5px;background:#558b2f;color:#fff;font-weight:bold;text-decoration:none;margin:10px 0;} .divider{border-top:1px solid #ccc;margin:20px 0;} .footer{font-size:12px;color:#666;text-align:center;margin-top:20px;}",
+    "metadata": {
+      "category": "Marketing",
+      "tags": ["newsletter", "promo", "advanced-email"],
+      "ownership": { "type": "org", "orgId": "org_123456", "userId": "user_789" },
+      "createdBy": "user_789",
+      "createdAt": { "$date": "2025-12-04T08:00:00.000Z" },
+      "updatedAt": { "$date": "2025-12-04T08:00:00.000Z" }
+    },
+    "createdBy": "user_789",
+    "createdAt": { "$date": "2025-12-04T09:39:15.960Z" },
+    "updatedAt": { "$date": "2025-12-05T12:31:42.519Z" },
+    "_class": "com.triaxa.templateService.model.template.UserDefineTemplate"
+  },
+  {
+    "_id": "tpl_4ba59f52174c4bd082f1cd33fb812826",
+    "orgId": "org_123456",
+    "name": "Holiday Greetings",
+    "description": "A responsive advanced marketing email with header, image, button, and footer.",
+    "status": "DRAFT",
+    "version": { "$numberLong": "1" },
+    "folderId": "folder_001",
+    "blocks": [
+      { "text": "Happy Holidays, {{firstName}}!", "type": "header" },
+      { "text": "http://localhost:8089/api/internal/content/templates/assets/a7403da8-bac6-4943-9dda-5014c12f6d79_pre7.png", "type": "image" },
+      { "text": "Wishing you a joyful holiday season and a prosperous new year.", "type": "paragraph" },
+      { "text": "Learn More|https://www.example.com/holidays", "type": "button" },
+      { "text": "", "type": "divider" },
+      { "text": "<div class='footer'>© 2025 Example Company</div>", "type": "rawHtml" }
+    ],
+    "styles": "body{font-family:Arial,sans-serif;margin:0;padding:0;background:#e3f2fd;} h1{color:#1976d2;text-align:center;} p{font-size:16px;line-height:1.5;color:#333;text-align:center;} a.button{display:inline-block;padding:12px 25px;border-radius:5px;background:#1976d2;color:#fff;font-weight:bold;text-decoration:none;margin:10px 0;} img{display:block;margin:20px auto;max-width:100%;border-radius:8px;} .divider{border-top:1px solid #ccc;margin:20px 0;} .footer{font-size:12px;color:#666;text-align:center;margin-top:20px;}",
+    "metadata": {
+      "category": "Marketing",
+      "tags": ["newsletter", "promo", "advanced-email"],
+      "ownership": { "type": "org", "orgId": "org_123456", "userId": "user_789" },
+      "createdBy": "user_789",
+      "createdAt": { "$date": "2025-12-04T08:00:00.000Z" },
+      "updatedAt": { "$date": "2025-12-04T08:00:00.000Z" }
+    },
+    "createdBy": "user_789",
+    "createdAt": { "$date": "2025-12-04T09:40:29.950Z" },
+    "updatedAt": { "$date": "2025-12-04T09:40:29.950Z" },
+    "_class": "com.triaxa.templateService.model.template.Template",
+    "assetId": "asset_5518bface38c43abb7db4acc2cd5c019"
+  },
+  {
+    "_id": "tpl_81b5dac08f83493daf22c8d406bbe5d3",
+    "orgId": "org_123456",
+    "name": "Product Launch",
+    "description": "A responsive advanced marketing email with header, image, button, and footer.",
+    "status": "DRAFT",
+    "version": { "$numberLong": "1" },
+    "folderId": "folder_001",
+    "blocks": [
+      { "text": "Introducing Our New Product!", "type": "header" },
+      { "text": "http://localhost:8089/api/internal/content/templates/assets/a7403da8-bac6-4943-9dda-5014c12f6d79_pre7.png", "type": "image" },
+      { "text": "Our latest product is designed to help you achieve more in less time.", "type": "paragraph" },
+      { "text": "Buy Now|https://www.example.com/product", "type": "button" },
+      { "text": "", "type": "divider" },
+      { "text": "Limited stock available. Don’t miss out!", "type": "paragraph" },
+      { "text": "<div class='footer'>© 2025 Example Company</div>", "type": "rawHtml" }
+    ],
+    "styles": "body{font-family:Arial,sans-serif;margin:0;padding:0;background:#fff;} h1{color:#e91e63;text-align:center;} p{font-size:16px;line-height:1.5;color:#333;text-align:center;} a.button{display:inline-block;padding:12px 25px;border-radius:5px;background:#e91e63;color:#fff;font-weight:bold;text-decoration:none;margin:10px 0;} img{display:block;margin:20px auto;max-width:100%;border-radius:8px;} .divider{border-top:1px solid #ddd;margin:20px 0;} .footer{font-size:12px;color:#999;text-align:center;margin-top:20px;}",
+    "metadata": {
+      "category": "Marketing",
+      "tags": ["newsletter", "promo", "advanced-email"],
+      "ownership": { "type": "org", "orgId": "org_123456", "userId": "user_789" },
+      "createdBy": "user_789",
+      "createdAt": { "$date": "2025-12-04T08:00:00.000Z" },
+      "updatedAt": { "$date": "2025-12-04T08:00:00.000Z" }
+    },
+    "createdBy": "user_789",
+    "createdAt": { "$date": "2025-12-04T09:36:48.317Z" },
+    "updatedAt": { "$date": "2025-12-04T09:36:48.317Z" },
+    "_class": "com.triaxa.templateService.model.template.Template",
+    "assetId": "asset_5518bface38c43abb7db4acc2cd5c019"
+  }
+]
+
+
