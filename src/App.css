@@ -705,6 +705,9 @@
   border: 1px solid var(--line);
   width: min(760px, 100%);
   max-height: 82vh;
+  /* `margin: auto` keeps the box dead-center both axes with the flex overlay,
+     and also centers it if flexbox is unavailable. */
+  margin: auto;
   display: flex;
   flex-direction: column;
   overflow: hidden;
@@ -718,6 +721,30 @@
   gap: 8px;
   padding: 10px 12px;
   border-bottom: 1px solid #e2e8f0;
+}
+
+/* The title may be long (it embeds the template name); it must yield space
+   to the action buttons, never push them out of the clipped panel. */
+
+.json-viewer-header .panel-title {
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+/* A clearly visible ✕ affordance at the panel's top-right corner. */
+
+.json-close-btn {
+  font-size: 15px;
+  line-height: 1;
+  font-weight: 700;
+  padding: 6px 10px;
+}
+
+.json-viewer-actions {
+  flex-shrink: 0;
+  white-space: nowrap;
 }
 
 .json-viewer-body {

@@ -78,7 +78,7 @@ export function JsonViewer({ template, onClose, onNotice }: JsonViewerProps): Re
         <pre className="json-viewer-body">{jsonText}</pre>
         <div className="json-viewer-footer">
           <span className="panel-hint">
-            Close with the ✕ button, the Esc key, or a click on the dark area around the box.
+            {/* Close with the ✕ button, the Esc key, or a click on the dark area around the box. */}
           </span>
         </div>
       </div>
